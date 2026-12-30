@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 240
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index"
+    }
+  ]
+}
